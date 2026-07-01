@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tokens — AI Explained for Business Owners</title>
+<meta name="description" content="What are tokens in AI? Explained in plain English for business owners using a bricks-and-bolts analogy. Why tokens are what you actually pay for.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 2 · How It's Built · 9 of 20</span>
+    <h1>Tokens</h1>
+    <p class="lead">Tokens are the little pieces AI reads and writes with — and, importantly, the thing you're billed for. Understand tokens and you understand your AI bill.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p>AI doesn't read whole words the way we do. It breaks text into small chunks called <strong>tokens</strong> — usually a short word or a piece of a longer word. "Cat" is one token; "unbelievable" might be three ("un," "believ," "able"). A rough rule: <strong>one token ≈ ¾ of a word</strong>, so 1,000 words is about 1,300 tokens.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>Tokens are the bricks and bolts.</strong> A builder doesn't think in "houses" — they think in bricks, boards, and fasteners, and they order and price materials by the piece. AI works the same way: it builds every sentence brick-by-brick out of tokens, and every service that sells you AI counts those bricks. More text in and out = more bricks = higher cost.</p>
+    </div>
+
+    <h2>Why you should care: tokens are the meter</h2>
+    <p>When you use a cloud AI service, you pay per token — for both what you send in <em>and</em> what comes back out. It's like a taxi meter running on words. This is usually cheap per request (fractions of a cent), but it adds up at volume, and it's completely predictable once you understand it.</p>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th>What you do</th><th>Tokens involved</th><th>Effect on cost</th></tr></thead>
+        <tbody>
+          <tr><td>Send a short question</td><td>Few input tokens</td><td>Cheap</td></tr>
+          <tr><td>Paste a 40-page contract</td><td>Many input tokens</td><td>More expensive per request</td></tr>
+          <tr><td>Ask for a one-line answer</td><td>Few output tokens</td><td>Cheap</td></tr>
+          <tr><td>Ask for a 10-page report</td><td>Many output tokens</td><td>More expensive per request</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Simple ways this saves you money</h2>
+    <ul class="check-list">
+      <li>Don't paste in a whole document if the AI only needs one section</li>
+      <li>Ask for the length you actually need — "in 3 bullet points," not "a full essay"</li>
+      <li>For huge repetitive jobs, use a smaller, cheaper engine (fewer cents per brick)</li>
+      <li>Reuse and trim context instead of re-sending the same background every time</li>
+    </ul>
+
+    <h2>Tokens and the "workbench" limit</h2>
+    <p>Tokens also measure how much the AI can hold in its working memory at once — its <a href="context-window.html">context window</a>. A model with a "128,000-token window" can keep about 96,000 words in front of it at a time. That's the next topic, and tokens are the unit it's measured in.</p>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>Tokens are simply how AI counts words — and how it charges for them. You don't need to count tokens by hand, but knowing they're the meter helps you keep costs sane and predictable. When I help a client design a tool, keeping token use lean is a routine part of making it affordable to run at scale.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="parameters.html">← Parameters &amp; Weights</a>
+      <a class="btn btn-primary" href="compute-gpus.html">Next: Compute &amp; GPUs →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

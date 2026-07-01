@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compute &amp; GPUs — AI Explained for Business Owners</title>
+<meta name="description" content="What is compute and why does AI need GPUs? Explained in plain English for business owners using a horsepower and workshop-machinery analogy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 2 · How It's Built · 10 of 20</span>
+    <h1>Compute &amp; GPUs</h1>
+    <p class="lead">You'll hear that AI needs "GPUs" and lots of "compute." Here's what that hardware is, in plain terms — and why it mostly isn't your problem.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p><strong>Compute</strong> is just shorthand for computing power — how much number-crunching muscle you have. AI needs a <em>lot</em> of it, and it gets that muscle from special chips called <strong>GPUs</strong>. Originally built to draw video-game graphics, GPUs turned out to be perfect for AI because they do thousands of small calculations at the same time.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>Compute is horsepower, and GPUs are the heavy machinery in the workshop.</strong> A regular computer chip (a CPU) is like one very skilled craftsman doing tasks one at a time. A GPU is like a workshop floor with a thousand workers doing their piece all at once. Building a car (training) needs an entire factory full of that machinery; driving one (using it) needs just a little. That's why the same word — "compute" — can mean a warehouse or a trickle depending on the job.</p>
+    </div>
+
+    <h2>Two very different hardware needs</h2>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th></th><th>Building the engine (training)</th><th>Driving it (using)</th></tr></thead>
+        <tbody>
+          <tr><td>Hardware</td><td>Thousands of top-end GPUs</td><td>One GPU — or none, if you rent</td></tr>
+          <tr><td>Cost</td><td>Millions</td><td>Pennies</td></tr>
+          <tr><td>Who pays it</td><td>The AI companies</td><td>You (a little)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Why this matters to your wallet</h2>
+    <p>Compute is the real cost underneath everything. When you rent AI from the cloud, you're really renting slices of someone else's GPU workshop by the second. When you run AI locally, you're buying your own smaller machine up front. Neither is "right" — it's the same choose-to-rent-or-own decision you face with lots of equipment, covered fully in <a href="local-vs-cloud.html">Local vs Cloud</a>.</p>
+
+    <h2>The good news for a small business</h2>
+    <p>You almost certainly don't need a workshop full of GPUs. Renting from the cloud means the AI companies bought all that machinery and you just pay for the minutes you use. And smaller engines now run comfortably on an ordinary business PC with a decent graphics card — enough for plenty of real tasks, completely privately.</p>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>"Compute" and "GPUs" sound intimidating, but they boil down to one practical choice: rent the horsepower by the minute (cloud) or buy a modest machine of your own (local). For most first projects, renting is the sensible start — no big purchase, no setup. When privacy or volume changes the math, owning hardware becomes worth it, and I can help you run that comparison for your situation.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="tokens.html">← Tokens</a>
+      <a class="btn btn-primary" href="prompts.html">Next: Prompts →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

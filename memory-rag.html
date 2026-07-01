@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory &amp; Retrieval — AI Explained for Business Owners</title>
+<meta name="description" content="How does AI remember your business? RAG and memory explained in plain English using a filing-cabinet analogy. Give AI knowledge of your own documents without retraining.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 4 · Going Further · 16 of 20</span>
+    <h1>Memory &amp; Retrieval</h1>
+    <p class="lead">This is the single most valuable technique for a business — how you make a generic AI actually know <em>your</em> company. It's simpler than fine-tuning and far more powerful than it sounds.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p>Out of the box, an AI knows a bit about the whole world and nothing about your business. It doesn't know your prices, your policies, or what you told a customer last week. <strong>Retrieval</strong> (you'll hear the acronym "RAG") fixes this by giving the AI a searchable library of your documents that it can look things up in, on demand, right when it needs them.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>Retrieval is giving the AI a filing cabinet.</strong> A brilliant new employee starts Monday knowing a lot about the world but nothing about <em>your</em> company. You don't send them back to school (that's <a href="fine-tuning.html">fine-tuning</a>) — you hand them a well-organized filing cabinet and say "whenever a customer asks something, pull the right folder first, then answer." Now they're instantly an expert on your business, and when the facts change, you just update the folder.</p>
+    </div>
+
+    <h2>Why this beats retraining, hands down</h2>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th></th><th>Filing cabinet (retrieval)</th><th>Retraining the engine</th></tr></thead>
+        <tbody>
+          <tr><td>Cost</td><td>Low</td><td>Very high</td></tr>
+          <tr><td>Update a price?</td><td>Edit one file, done instantly</td><td>Re-do an expensive process</td></tr>
+          <tr><td>Can it cite sources?</td><td>Yes — points to the exact folder</td><td>No — facts are blurred in</td></tr>
+          <tr><td>Cuts <a href="hallucinations.html">hallucinations</a>?</td><td>Dramatically — it quotes real docs</td><td>Not reliably</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What it looks like in practice</h2>
+    <p>A customer asks your website assistant, "Do you ship to Canada, and how long does it take?" Behind the scenes, the AI searches your shipping-policy documents, pulls the two relevant paragraphs onto its <a href="context-window.html">workbench</a>, and answers using <em>your</em> real policy — not a guess. It can even show the customer which policy it quoted.</p>
+
+    <h2>Two flavors of "memory"</h2>
+    <ul class="check-list">
+      <li><strong>Knowledge retrieval:</strong> a filing cabinet of your documents, policies, and products — facts the AI looks up.</li>
+      <li><strong>Conversational memory:</strong> remembering this particular customer and past chats, so it doesn't ask the same questions twice.</li>
+    </ul>
+    <p>Most business tools use both: a filing cabinet for company knowledge, plus a running memory for each customer relationship.</p>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>This is usually <em>the</em> unlock for a business. It turns a generic chatbot into something that genuinely knows your company — accurately, with sources, and updatable in seconds. If you build one AI capability this year, it's probably this. Designing your filing cabinet — what goes in it, how it's organized, how it stays current — is a core part of what I build with clients.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="fine-tuning.html">← Fine-Tuning</a>
+      <a class="btn btn-primary" href="tools.html">Next: Tools &amp; Function Calling →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

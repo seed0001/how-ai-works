@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neural Networks — AI Explained for Business Owners</title>
+<meta name="description" content="What is a neural network? Explained in plain English for business owners using a house-wiring analogy. Understand the structure inside an AI without any math.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 1 · The Basics · 4 of 20</span>
+    <h1>Neural Networks</h1>
+    <p class="lead">This is the "brain-like" structure inside the engine. You'll never have to build one — but a two-minute mental picture makes everything else click.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p>A <strong>neural network</strong> is the actual structure inside an AI model — loosely inspired by how brain cells connect. Picture a huge web of tiny switches, arranged in layers, each connected to the next. Information flows in one end, passes through layer after layer of switches, and an answer comes out the other end.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>It's like the electrical wiring of a large house.</strong> You flip a switch at the front door (the input), and electricity flows through a web of wires, junction boxes, and relays hidden in the walls, until a light turns on in the back bedroom (the output). You don't see the wiring, and you don't need to — but the way it's all connected determines what happens when you flip each switch. A neural network is that wiring, just with billions of connections instead of a few hundred.</p>
+    </div>
+
+    <h2>Why "layers" matter</h2>
+    <p>The wiring isn't random — it's organized in layers, and each layer handles a slightly bigger idea than the one before it. In a network that reads text, early layers might recognize individual letters and words; middle layers grasp phrases and grammar; later layers understand meaning and intent. Simple pieces stacking up into understanding — the same way a house is framed stud-by-stud before it becomes rooms.</p>
+
+    <h2>Where the "learning" actually lives</h2>
+    <p>Every one of those billions of connections has a strength setting — like a dimmer on each wire deciding how much signal passes through. <strong>Learning is nothing more than adjusting all those dimmers</strong> until the whole house lights up correctly for the situations it was trained on. Those settings have a name — <a href="parameters.html">parameters (or weights)</a> — and they're the next topic.</p>
+
+    <h2>The honest truth about "brain-like"</h2>
+    <p>The brain comparison is a loose metaphor, not a literal fact. A neural network doesn't think or feel. It's a very large, very cleverly-wired system for turning inputs into outputs. Impressive? Absolutely. Conscious? No. Keeping that straight will save you from both hype and fear.</p>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>You will never wire one of these by hand — that's already done inside every model you'll use. The takeaway is just the picture: AI is a vast web of tuned connections, not a mind. That's why it's brilliant at patterns and terrible at knowing when it's wrong — a theme we'll return to when we talk about <a href="hallucinations.html">hallucinations</a>.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="machine-learning.html">← How Machines "Learn"</a>
+      <a class="btn btn-primary" href="large-language-models.html">Next: Large Language Models →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

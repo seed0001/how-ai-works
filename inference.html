@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inference (Running the AI) — AI Explained for Business Owners</title>
+<meta name="description" content="What is inference in AI? Explained in plain English for business owners using a 'driving the car' analogy. What actually happens each time you use AI, and what it costs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 3 · How It Works · 13 of 20</span>
+    <h1>Inference (Running the AI)</h1>
+    <p class="lead">"Inference" is the fancy word for actually using a trained model. If training was building the car, inference is driving it — and it's where nearly all your day-to-day activity happens.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p><strong>Inference</strong> is what happens every time you send the AI a request and it produces an answer. The engine takes your <a href="prompts.html">prompt</a>, runs it through all those tuned <a href="parameters.html">parameters</a>, and generates a response one <a href="tokens.html">token</a> at a time. You've been picturing this all along — it's just the technical name for "using it."</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>Inference is driving the car.</strong> The factory (training) is long done. Now you're behind the wheel, using the finished vehicle to actually get somewhere. Each trip uses a little fuel and a little wear — cheap compared to building the car, but not free, and it adds up the more you drive. Every question you ask an AI is one trip.</p>
+    </div>
+
+    <h2>What a single "trip" costs</h2>
+    <p>Each request burns a small amount of <a href="compute-gpus.html">compute</a> and, if you're renting from the cloud, a small fee based on <a href="tokens.html">tokens</a>. Individually it's tiny — often a fraction of a cent. The reason to understand it is <em>scale</em>: an AI answering ten questions a day costs nothing; one answering 100,000 customer messages a day is a real line item you'll want to plan for.</p>
+
+    <h2>Why AI "types" its answer out</h2>
+    <p>Ever notice AI responses appear word-by-word? That's inference happening live — the engine genuinely produces one token, then the next, each based on everything so far. It's not a loading animation; you're watching it build the sentence brick by brick in real time.</p>
+
+    <h2>The levers you can pull</h2>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th>Lever</th><th>Effect</th></tr></thead>
+        <tbody>
+          <tr><td>Engine size</td><td>A smaller model = faster, cheaper trips; a bigger one = smarter but slower</td></tr>
+          <tr><td>Answer length</td><td>Shorter answers finish faster and cost less</td></tr>
+          <tr><td>Rent vs. own</td><td>Cloud = pay per trip; local = pay once for the car, then drive free</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>Every time your tool answers a question, that's one inference — one trip. For a handful of users it's practically free. Before rolling something out to thousands of customers, it's worth doing simple math on trips-per-day so there are no surprises. Estimating that running cost, and choosing the setup that keeps it low, is part of how I help clients plan a tool they can actually afford to scale.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="context-window.html">← The Context Window</a>
+      <a class="btn btn-primary" href="hallucinations.html">Next: Hallucinations →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

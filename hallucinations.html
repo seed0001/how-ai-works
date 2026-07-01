@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hallucinations — AI Explained for Business Owners</title>
+<meta name="description" content="What are AI hallucinations? Explained in plain English for business owners using a 'mechanic who guesses' analogy. Why AI makes things up and how to protect your business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 3 · How It Works · 14 of 20</span>
+    <h1>Hallucinations</h1>
+    <p class="lead">The most important weakness to understand: sometimes AI confidently states things that are flat-out wrong. Here's why it happens — and how to keep it from burning your business.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p>A <strong>hallucination</strong> is when AI produces something false but says it with total confidence — a made-up statistic, a fake policy detail, a citation to a document that doesn't exist. It's not lying (there's no intent). Remember, an LLM is fundamentally a <a href="large-language-models.html">very good guesser of the next word</a>. Usually the most likely-sounding words are also true. Sometimes they just <em>sound</em> right and aren't.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>It's like a mechanic who won't admit he's unsure.</strong> You ask what's wrong with your car. A good mechanic says "I'm not sure, let me check." A hallucinating mechanic — not wanting to look stumped — gives you a confident, detailed, completely made-up diagnosis. He's not trying to con you; he's just wired to always have a smooth answer. AI has that same instinct to always sound sure, whether or not it actually knows.</p>
+    </div>
+
+    <h2>When hallucinations are most likely</h2>
+    <ul class="check-list">
+      <li>You ask about something very specific it was never taught (your prices, a niche law)</li>
+      <li>You ask about recent events past its <a href="training.html">knowledge cutoff</a></li>
+      <li>You push it for exact numbers, dates, names, or quotes it doesn't actually have</li>
+      <li>The question is obscure and it has thin patterns to draw on</li>
+    </ul>
+
+    <h2>How to protect your business</h2>
+    <p>Hallucinations aren't a reason to avoid AI — they're a reason to build it properly. The fixes are well understood:</p>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th>Guardrail</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><td>Give it the facts</td><td>Feed it your real documents so it quotes truth, not guesses — see <a href="memory-rag.html">retrieval</a></td></tr>
+          <tr><td>Ask for sources</td><td>Require it to point to where an answer came from, so you can check</td></tr>
+          <tr><td>Human in the loop</td><td>A person reviews anything high-stakes before it goes out</td></tr>
+          <tr><td>Right-size the trust</td><td>Great for drafts and summaries; verify before it touches money or legal</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>The golden rule</h2>
+    <p><strong>Use AI for tasks where a wrong answer is easy to catch, and add checks wherever a wrong answer is costly.</strong> Drafting an email? A mistake is obvious and harmless. Quoting a customer a price or a legal term? That needs a fact source and a human check. Match the safety net to the stakes.</p>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>Never deploy a "bare" AI on high-stakes questions and assume it's always right — it will occasionally be confidently wrong. The good news: with the right facts fed in and sensible checks, hallucinations drop dramatically. Building those guardrails so your tool is trustworthy — not just impressive — is one of the most important things I do on any project.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="inference.html">← Inference</a>
+      <a class="btn btn-primary" href="fine-tuning.html">Next: Fine-Tuning →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

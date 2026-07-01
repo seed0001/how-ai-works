@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Context Window — AI Explained for Business Owners</title>
+<meta name="description" content="What is the context window in AI? Explained in plain English for business owners using a workbench analogy. Why AI 'forgets' and how much it can hold at once.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 3 · How It Works · 12 of 20</span>
+    <h1>The Context Window</h1>
+    <p class="lead">Ever notice an AI "forget" what you told it earlier? That's the context window. It explains one of AI's most confusing quirks — and how to work around it.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p>The <strong>context window</strong> is how much the AI can hold in front of it at one time — your instructions, the documents you pasted, and the conversation so far. It's measured in <a href="tokens.html">tokens</a>. When people say a model has a "128k context window," they mean it can keep about 96,000 words in view at once. Go past that, and the oldest stuff falls off the edge.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>The context window is the size of your workbench.</strong> A mechanic can only lay out so many parts and tools on the bench at once. Everything on the bench, they can see and use immediately. But the bench has edges — pile on too much and older items get pushed off onto the floor, out of reach. The AI is the same: it works brilliantly with whatever's "on the bench," but it has no idea about anything that's fallen off.</p>
+    </div>
+
+    <h2>This is why AI seems to "forget"</h2>
+    <p>The model has no long-term memory of your conversation by default. Each time it responds, it re-reads whatever is currently on the bench. In a long chat, early details slide off the edge — so it "forgets" your name from an hour ago, not because it's careless, but because that part literally isn't in front of it anymore.</p>
+
+    <h2>Bigger bench, bigger possibilities</h2>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th>Bench size</th><th>Roughly holds</th><th>Good for</th></tr></thead>
+        <tbody>
+          <tr><td>Small (8k tokens)</td><td>~12 pages</td><td>Quick chats, single emails</td></tr>
+          <tr><td>Medium (128k tokens)</td><td>~200 pages</td><td>Long documents, whole contracts</td></tr>
+          <tr><td>Large (1M+ tokens)</td><td>~1,500 pages</td><td>Entire manuals, big record sets at once</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>The workarounds (and why they matter)</h2>
+    <p>A bigger bench isn't a cure-all — it costs more per use, and even a huge bench eventually fills. The real solutions are architectural:</p>
+    <ul class="check-list">
+      <li>Give the AI a filing cabinet it can pull from as needed — that's <a href="memory-rag.html">retrieval</a></li>
+      <li>Summarize older parts of a conversation to keep the bench tidy</li>
+      <li>Only put on the bench what's relevant to the task right now</li>
+    </ul>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>When an AI "forgets," it's not broken — it just ran out of bench space. For a real business tool, you rarely fix this by buying the biggest window; you design the tool to keep the right things on the bench and store the rest in a filing cabinet it can reach into. Designing that flow so your AI reliably "remembers" the right things is one of the most valuable things I build for clients.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="prompts.html">← Prompts</a>
+      <a class="btn btn-primary" href="inference.html">Next: Inference (Running It) →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parameters &amp; Weights — AI Explained for Business Owners</title>
+<meta name="description" content="What are parameters and weights in AI? Explained in plain English for business owners using an engine-tuning analogy. Why 'billions of parameters' matters (and when it doesn't).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 2 · How It's Built · 8 of 20</span>
+    <h1>Parameters &amp; Weights</h1>
+    <p class="lead">You'll see models advertised as "7 billion parameters" or "400 billion." Here's what that number actually means — and why bigger isn't always better for you.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p><strong>Parameters</strong> (also called <strong>weights</strong>) are the millions or billions of internal settings the model tuned during <a href="training.html">training</a>. Remember the <a href="neural-networks.html">wiring analogy</a> — every connection has a "dimmer." Each parameter is one of those dimmers. All the model's knowledge and skill lives in the exact position of all those dials.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>Parameters are the tuning of the engine.</strong> Two engines can be physically identical, but one's been carefully tuned by a master mechanic — fuel mixture, timing, valve settings all dialed in — and it runs beautifully, while an untuned one sputters. AI parameters are those settings, except there are billions of them, and they were tuned automatically by feeding the engine examples until it ran smoothly.</p>
+    </div>
+
+    <h2>What "billions of parameters" tells you</h2>
+    <p>Roughly, more parameters means a bigger, more capable engine — more room to store nuance and handle hard problems. But it also means a heavier, thirstier engine: slower to run and more expensive per use. It's the classic trade-off between a big V8 and an efficient 4-cylinder.</p>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th>Size</th><th>Feels like</th><th>Trade-off</th></tr></thead>
+        <tbody>
+          <tr><td>Smaller (a few billion)</td><td>Quick, nimble, cheap</td><td>Fast &amp; affordable, but weaker on hard reasoning</td></tr>
+          <tr><td>Larger (hundreds of billions)</td><td>Powerful, thoughtful</td><td>Handles complexity, but slower and pricier per use</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Bigger isn't automatically better for you</h2>
+    <p>This is the practical lesson. You don't put a race-car engine in a delivery van. If your task is "sort incoming emails into three buckets," a small, cheap model does it instantly and reliably — paying for a giant model would be like commuting in a Formula 1 car. Matching engine size to the job is one of the easiest ways to keep AI both fast and affordable.</p>
+
+    <h2>Why you can't just "read" the parameters</h2>
+    <p>A fair question: if all the knowledge is in these dials, can't we open it up and see what it knows? Not really. The meaning is spread across billions of settings with no tidy labels — like trying to understand a symphony by measuring the exact tension of every string. This is why AI can be hard to fully explain, and why <a href="ai-safety.html">testing and guardrails</a> matter so much.</p>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>You'll never set a parameter by hand — they're baked into the engine. The one decision this affects is <em>which engine to pick</em>. Don't be dazzled by the biggest number; the right-sized engine for the job is faster, cheaper, and usually more than good enough. Sizing the engine to your actual workload is a quick win I help clients make early.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="training.html">← Training</a>
+      <a class="btn btn-primary" href="tokens.html">Next: Tokens →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

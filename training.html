@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Training — AI Explained for Business Owners</title>
+<meta name="description" content="What is AI training? Explained in plain English for business owners using a car-factory analogy. Why training happens once, costs a fortune, and why you won't do it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">AI</span> AI, Explained Simply</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#basics">The Basics</a></li>
+      <li><a href="index.html#built">How It's Built</a></li>
+      <li><a href="index.html#works">How It Works</a></li>
+      <li><a href="index.html#further">Going Further</a></li>
+      <li><a href="work-with-me.html">Work With Me</a></li>
+      <li><a href="https://seed0001.github.io/who-i-am/index.html">← Portfolio</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Part 2 · How It's Built · 7 of 20</span>
+    <h1>Training</h1>
+    <p class="lead">Training is how a raw pile of data becomes a working engine. It's the factory step — and understanding it saves you from a very expensive misconception.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow prose">
+
+    <p><strong>Training</strong> is the process of building the model: feeding it mountains of <a href="data.html">data</a> and letting it adjust its billions of internal settings until it's good at its job. It's slow, it's enormously expensive, and — crucially — <strong>it happens once, up front.</strong> After that, the finished engine is copied and reused endlessly.</p>
+
+    <div class="analogy">
+      <div class="label">The core analogy</div>
+      <p><strong>Training is building the car in the factory.</strong> Designing and manufacturing a car takes years, a giant plant, and a fortune in tooling. But you, the buyer, don't pay for the factory each time you drive — that cost was spent once, then spread across millions of cars. AI training is identical: a company spends tens of millions building the engine once, and everyone who uses it afterward just pays a tiny bit to "drive."</p>
+    </div>
+
+    <h2>Training vs. using — don't mix them up</h2>
+    <p>This is the misconception that costs businesses money and time. People assume that to use AI on their data, they must "train their own model." Almost never true. Training builds the engine; <a href="inference.html">using</a> it is just driving. You'll spend essentially all your time driving.</p>
+    <div class="table-wrap">
+      <table class="def-table">
+        <thead><tr><th></th><th>Training</th><th>Using (Inference)</th></tr></thead>
+        <tbody>
+          <tr><td>Analogy</td><td>Building the car</td><td>Driving the car</td></tr>
+          <tr><td>Cost</td><td>Millions of dollars</td><td>Fractions of a cent per use</td></tr>
+          <tr><td>How often</td><td>Once</td><td>Every single request</td></tr>
+          <tr><td>Who does it</td><td>OpenAI, Google, Anthropic…</td><td>You</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>"But I want it to know my business!"</h2>
+    <p>Perfectly reasonable — and you can absolutely have that <em>without</em> retraining anything. There are far cheaper, faster ways to give a ready-made engine knowledge of your business: feeding it information in the moment (<a href="prompts.html">prompting</a>), giving it a reference library it can look things up in (<a href="memory-rag.html">retrieval</a>), or lightly adjusting it (<a href="fine-tuning.html">fine-tuning</a>). Full training is almost never the answer for a normal business.</p>
+
+    <h2>Why the engine has a "knowledge cutoff"</h2>
+    <p>Because training happened at a fixed point in time, the model's built-in knowledge stops at that date — like a textbook printed last year. It won't know this morning's news or your latest price change unless you tell it. That's not a flaw to fix with retraining; it's a gap you fill with the techniques above.</p>
+
+    <div class="callout">
+      <h3>👉 What this means for you</h3>
+      <p>Relax — you are not going to spend millions "training an AI." That work is done. Your job is to take a finished engine and feed it the right information at the right moment. If a vendor tells you that you need to train a custom model to answer questions about your own documents, get a second opinion. That's usually a much simpler (and cheaper) problem than it sounds.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container">
+    <div class="btn-row" style="justify-content:space-between;">
+      <a class="btn btn-ghost" href="data.html">← Data: The Raw Material</a>
+      <a class="btn btn-primary" href="parameters.html">Next: Parameters &amp; Weights →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><span class="mark">AI</span> AI, Explained Simply</div>
+      <p>A plain-English guide for business owners who want to understand AI well enough to build their own — with car and house analogies instead of jargon. Created by Travis Bollenbach.</p>
+    </div>
+    <div>
+      <h4>The Guide</h4>
+      <a href="what-is-ai.html">The Basics</a>
+      <a href="data.html">How It's Built</a>
+      <a href="prompts.html">How It Works</a>
+      <a href="memory-rag.html">Going Further</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="work-with-me.html">Work With Me</a>
+      <a href="mailto:travisbollenbach@gmail.com">Email</a>
+      <a href="https://seed0001.github.io/who-i-am/index.html">Portfolio</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Travis Bollenbach. All rights reserved.</span>
+    <span>Plain-English AI education · no jargon required</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
